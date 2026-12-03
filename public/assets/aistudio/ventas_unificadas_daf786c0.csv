@@ -1,0 +1,556 @@
+﻿id_venta,fecha_venta,producto,estrategia,estatus,pais,forma_pago,moneda_compra,valor_pagado_usd,ingreso_recibido_usd,comprador_id,producto_principal,tipo_item,combinacion
+V0001,2026-04-23 19:03,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0234,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0002,2026-04-23 19:03,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0234,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0003,2026-04-23 19:03,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0234,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0004,2026-04-23 20:37,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0233,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0005,2026-04-23 20:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0232,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0006,2026-04-23 20:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0231,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0007,2026-04-23 20:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0230,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0008,2026-04-23 20:38,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,PayPal,USD,9.97,4.44,C0230,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0009,2026-04-23 20:38,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,PayPal,USD,9.97,4.44,C0230,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0010,2026-04-23 20:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0229,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0011,2026-04-23 20:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0228,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0012,2026-04-23 20:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0227,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0013,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0222,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0014,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0226,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0015,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0225,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0016,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0224,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0017,2026-04-23 20:39,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0224,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0018,2026-04-23 20:39,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0224,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0019,2026-04-23 20:39,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0224,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0020,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0223,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0021,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0221,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0022,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0220,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0023,2026-04-23 20:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0216,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0024,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0213,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0025,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0212,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0026,2026-04-23 20:40,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0216,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0027,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0214,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0028,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0211,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0029,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0215,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0030,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0219,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0031,2026-04-23 20:40,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0216,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0032,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0217,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0033,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0218,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0034,2026-04-23 20:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0210,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0035,2026-04-23 20:40,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0216,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0036,2026-04-23 20:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0206,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0037,2026-04-23 20:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0204,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0038,2026-04-23 20:41,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0205,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0039,2026-04-23 20:41,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0205,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0040,2026-04-23 20:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0203,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0041,2026-04-23 20:41,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0205,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0042,2026-04-23 20:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0207,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0043,2026-04-23 20:41,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0208,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0044,2026-04-23 20:41,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0208,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0045,2026-04-23 20:41,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0208,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0046,2026-04-23 20:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0209,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0047,2026-04-23 20:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0208,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0048,2026-04-23 20:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0205,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0049,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0190,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0050,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0191,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0051,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0192,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0052,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0194,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0053,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0195,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0054,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0196,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0055,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0193,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0056,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0198,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0057,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0199,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0058,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0200,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0059,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0201,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0060,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0202,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0061,2026-04-23 20:42,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0197,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0062,2026-04-23 20:43,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0181,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0063,2026-04-23 20:43,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0181,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0064,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0183,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0065,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0181,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0066,2026-04-23 20:43,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0184,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0067,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0184,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0068,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0187,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0069,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0186,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0070,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0188,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0071,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0189,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0072,2026-04-23 20:43,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0185,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0073,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0172,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0074,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0173,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0075,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0171,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0076,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0179,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0077,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0169,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0078,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0168,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0079,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0174,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0080,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0170,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0081,2026-04-23 20:44,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0175,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0082,2026-04-23 20:44,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0181,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0083,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0177,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0084,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0182,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0085,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0178,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0086,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0180,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0087,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0176,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0088,2026-04-23 20:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0175,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0089,2026-04-23 20:44,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0178,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0090,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0154,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0091,2026-04-23 20:45,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0155,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0092,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0155,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0093,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0156,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0094,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0157,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0095,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0158,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0096,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0160,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0097,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0159,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0098,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0163,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0099,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0164,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0100,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0165,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0101,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0166,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0102,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0167,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0103,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0161,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0104,2026-04-23 20:45,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0162,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0105,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0149,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0106,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0144,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0107,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0145,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0108,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0146,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0109,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0147,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0110,2026-04-23 20:46,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0148,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0111,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0148,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0112,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0151,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0113,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0152,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0114,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0153,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0115,2026-04-23 20:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0150,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0116,2026-04-23 20:47,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0138,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0117,2026-04-23 20:47,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0139,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0118,2026-04-23 20:47,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0140,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0119,2026-04-23 20:47,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0141,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0120,2026-04-23 20:47,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0143,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0121,2026-04-23 20:47,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0144,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0122,2026-04-23 20:47,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0142,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0123,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0132,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0124,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0129,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0125,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0128,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0126,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0130,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0127,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0131,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0128,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0133,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0129,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0137,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0130,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0116,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0131,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0135,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0132,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0136,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0133,2026-04-23 20:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0134,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0134,2026-04-23 20:49,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0121,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0135,2026-04-23 20:49,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0124,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0136,2026-04-23 20:49,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0122,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0137,2026-04-23 20:49,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0125,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0138,2026-04-23 20:49,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0123,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0139,2026-04-23 20:49,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0126,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0140,2026-04-23 20:49,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0126,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0141,2026-04-23 20:49,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0127,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0142,2026-04-23 20:49,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0124,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0143,2026-04-23 20:50,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0120,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0144,2026-04-23 20:50,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0119,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0145,2026-04-23 20:50,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0117,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0146,2026-04-23 20:50,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0118,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0147,2026-04-23 20:51,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,PayPal,USD,9.97,4.44,C0116,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0148,2026-04-23 20:51,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0115,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0149,2026-04-23 20:51,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0114,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0150,2026-04-23 20:52,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0111,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0151,2026-04-23 20:52,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0113,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0152,2026-04-23 20:52,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0113,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0153,2026-04-23 20:52,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0112,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0154,2026-04-23 20:52,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0110,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0155,2026-04-23 20:52,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0109,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0156,2026-04-23 20:52,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0109,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0157,2026-04-23 20:52,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0109,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0158,2026-04-23 20:53,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0107,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0159,2026-04-23 20:53,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0108,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0160,2026-04-23 20:54,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0103,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0161,2026-04-23 20:54,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0102,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0162,2026-04-23 20:54,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0104,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0163,2026-04-23 20:54,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0105,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0164,2026-04-23 20:54,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0106,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0165,2026-04-23 20:55,Restauración Intestinal,Lanzamiento,Completo,Estados Unidos,PayPal,USD,9.97,4.44,C0097,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0166,2026-04-23 20:55,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0101,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0167,2026-04-23 20:55,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0100,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0168,2026-04-23 20:55,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0099,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0169,2026-04-23 20:55,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0098,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0170,2026-04-23 20:55,Mujer Metabólica,Lanzamiento,Completo,Estados Unidos,PayPal,USD,67.0,29.19,C0097,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0171,2026-04-23 20:55,Cenas Antiinflamatorias,Lanzamiento,Completo,Estados Unidos,PayPal,USD,9.97,4.44,C0097,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0172,2026-04-23 20:55,Infusiones Liberadoras,Lanzamiento,Completo,Estados Unidos,PayPal,USD,9.97,4.44,C0097,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0173,2026-04-23 20:56,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0095,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0174,2026-04-23 20:56,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0094,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0175,2026-04-23 20:56,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0096,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0176,2026-04-23 20:57,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0092,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0177,2026-04-23 20:57,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0093,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0178,2026-04-23 20:59,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0090,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0179,2026-04-23 20:59,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,PayPal,USD,9.97,4.44,C0091,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0180,2026-04-23 20:59,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0091,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0181,2026-04-23 21:00,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0089,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0182,2026-04-23 21:00,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0088,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0183,2026-04-23 21:01,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0087,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0184,2026-04-23 21:01,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0086,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0185,2026-04-23 21:01,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0086,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0186,2026-04-23 21:01,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0086,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0187,2026-04-23 21:02,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0085,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0188,2026-04-23 21:02,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0084,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0189,2026-04-23 21:02,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0083,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0190,2026-04-23 21:02,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0082,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0191,2026-04-23 21:03,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0080,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0192,2026-04-23 21:03,Mujer Metabólica,Lanzamiento,Completo,Estados Unidos,Tarjeta de Crédito,USD,67.0,29.19,C0077,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0193,2026-04-23 21:03,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0078,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0194,2026-04-23 21:03,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0081,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0195,2026-04-23 21:03,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0079,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0196,2026-04-23 21:04,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0076,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0197,2026-04-23 21:04,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0075,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0198,2026-04-23 21:05,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0074,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0199,2026-04-23 21:06,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0072,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0200,2026-04-23 21:06,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0073,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0201,2026-04-23 21:06,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0073,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0202,2026-04-23 21:06,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0073,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0203,2026-04-23 21:06,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0073,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0204,2026-04-23 21:07,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0071,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0205,2026-04-23 21:09,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0067,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0206,2026-04-23 21:09,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0068,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0207,2026-04-23 21:09,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0066,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0208,2026-04-23 21:09,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0070,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0209,2026-04-23 21:09,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0069,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0210,2026-04-23 21:10,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0065,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0211,2026-04-23 21:11,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0063,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0212,2026-04-23 21:11,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0063,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0213,2026-04-23 21:11,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0063,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0214,2026-04-23 21:11,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0064,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0215,2026-04-23 21:11,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0063,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0216,2026-04-23 21:14,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0062,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0217,2026-04-23 21:14,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0062,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0218,2026-04-23 21:16,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0061,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0219,2026-04-23 21:18,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0060,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0220,2026-04-23 21:19,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0059,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0221,2026-04-23 21:19,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0059,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0222,2026-04-23 21:19,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0059,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0223,2026-04-23 21:19,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0059,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0224,2026-04-23 21:22,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0058,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0225,2026-04-23 21:23,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0056,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0226,2026-04-23 21:23,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0055,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0227,2026-04-23 21:23,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0057,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0228,2026-04-23 21:29,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0054,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0229,2026-04-23 21:31,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0053,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0230,2026-04-23 21:33,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0052,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0231,2026-04-23 21:34,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0051,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0232,2026-04-23 21:37,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0050,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0233,2026-04-23 21:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0049,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0234,2026-04-23 21:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0048,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0235,2026-04-23 21:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0047,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0236,2026-04-23 21:46,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0046,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0237,2026-04-23 21:47,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0045,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0238,2026-04-23 21:48,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0044,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0239,2026-04-23 21:55,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0043,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0240,2026-04-23 21:55,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0043,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0241,2026-04-23 21:56,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0042,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0242,2026-04-23 21:59,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0041,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0243,2026-04-23 21:59,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0041,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0244,2026-04-23 22:01,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0040,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0245,2026-04-23 22:05,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0039,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0246,2026-04-23 22:05,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0038,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0247,2026-04-23 22:05,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0037,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0248,2026-04-23 22:16,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0036,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0249,2026-04-23 22:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0035,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0250,2026-04-23 22:56,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0034,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0251,2026-04-23 23:37,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0033,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0252,2026-04-23 23:37,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0033,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0253,2026-04-24 02:39,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0032,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0254,2026-04-24 07:32,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0031,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0255,2026-04-24 08:55,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0030,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0256,2026-04-24 08:55,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0030,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0257,2026-04-24 10:36,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0029,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0258,2026-04-24 13:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0028,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0259,2026-04-24 14:51,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0027,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0260,2026-04-24 22:08,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0026,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0261,2026-04-25 08:23,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0025,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0262,2026-04-25 08:34,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0024,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0263,2026-04-25 09:12,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0023,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0264,2026-04-25 18:44,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0022,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0265,2026-04-26 09:55,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0021,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0266,2026-04-26 11:40,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0020,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0267,2026-04-26 12:22,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0019,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0268,2026-04-26 12:27,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0018,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0269,2026-04-26 14:04,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0017,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0270,2026-04-26 17:09,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0016,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0271,2026-04-26 20:29,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0015,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0272,2026-04-26 20:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0014,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0273,2026-04-26 20:50,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0013,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0274,2026-04-26 23:25,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0012,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0275,2026-04-26 23:25,Cenas Antiinflamatorias,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0012,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0276,2026-04-26 23:25,Infusiones Liberadoras,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0012,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0277,2026-04-26 23:25,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0012,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0278,2026-04-27 06:53,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0011,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0279,2026-04-27 11:54,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0010,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0280,2026-04-27 13:52,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0009,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0281,2026-04-27 14:37,Mujer Metabólica,Lanzamiento,Completo,Estados Unidos,Tarjeta de Crédito,USD,67.0,29.19,C0008,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0282,2026-04-27 16:41,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0007,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0283,2026-04-27 17:23,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0006,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0284,2026-04-27 19:16,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0005,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0285,2026-04-27 19:38,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.19,C0004,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0286,2026-04-27 20:20,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0003,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0287,2026-04-27 20:56,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,PayPal,USD,67.0,29.19,C0002,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0288,2026-04-29 14:37,Restauración Intestinal,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,10.52,4.44,C0001,Mujer Metabólica,Complemento,Mujer Metabólica × Lanzamiento
+V0289,2026-04-29 14:37,Mujer Metabólica,Lanzamiento,Completo,Costa Rica,Tarjeta de Crédito,CRC,70.69,29.2,C0001,Mujer Metabólica,Principal,Mujer Metabólica × Lanzamiento
+V0290,2026-08-06 20:29,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,17.94,7.41,C0483,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0291,2026-08-07 10:05,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,17.94,7.41,C0492,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0292,2026-08-22 15:02,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0491,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0293,2026-08-22 15:03,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0490,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0294,2026-08-22 15:34,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0489,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0295,2026-08-22 15:37,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0488,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0296,2026-08-22 15:43,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0487,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0297,2026-08-22 16:04,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0486,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0298,2026-08-22 19:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0197,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0299,2026-08-22 21:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0485,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0300,2026-08-24 09:44,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0484,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0301,2026-08-24 14:56,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0483,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0302,2026-08-24 19:43,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,México,PayPal,MXN,13.8,5.84,C0482,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0303,2026-08-24 20:26,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0481,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0304,2026-08-25 11:07,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0480,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0305,2026-08-25 14:03,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.79,C0479,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0306,2026-08-25 21:09,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0478,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0307,2026-08-26 08:36,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0477,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0308,2026-08-26 10:27,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0476,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0309,2026-08-26 10:36,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0475,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0310,2026-08-26 14:12,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0474,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0311,2026-08-26 18:39,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0473,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0312,2026-08-26 18:42,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0472,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0313,2026-08-26 19:22,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0471,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0314,2026-08-26 19:58,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Guatemala,Tarjeta de Crédito,GTQ,13.77,5.83,C0470,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0315,2026-08-26 20:46,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0169,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0316,2026-08-26 20:54,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0469,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0317,2026-08-26 21:33,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0096,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0318,2026-08-26 21:52,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0468,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0319,2026-08-26 22:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0467,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0320,2026-08-27 00:07,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0466,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0321,2026-08-27 05:17,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0465,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0322,2026-08-27 06:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0464,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0323,2026-08-27 07:15,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0463,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0324,2026-08-27 07:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0462,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0325,2026-08-27 08:22,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0461,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0326,2026-08-27 08:38,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0460,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0327,2026-08-27 09:07,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0459,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0328,2026-08-27 09:30,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0458,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0329,2026-08-27 10:32,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0457,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0330,2026-08-27 15:28,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0456,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0331,2026-08-27 16:37,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0455,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0332,2026-08-27 17:51,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0454,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0333,2026-08-28 06:53,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0453,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0334,2026-08-28 09:36,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0452,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0335,2026-08-28 13:11,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0451,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0336,2026-08-28 20:30,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0450,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0337,2026-08-28 20:33,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0449,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0338,2026-08-28 23:28,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0448,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0339,2026-08-29 06:06,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0447,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0340,2026-08-29 08:53,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0446,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0341,2026-08-29 09:13,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0445,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0342,2026-08-29 09:43,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0444,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0343,2026-08-29 10:22,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0443,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0344,2026-08-29 10:57,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0442,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0345,2026-08-30 07:33,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0441,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0346,2026-08-30 07:40,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0440,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0347,2026-08-30 09:02,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0439,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0348,2026-08-30 09:33,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0438,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0349,2026-08-30 09:51,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0437,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0350,2026-08-30 10:01,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0436,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0351,2026-08-30 17:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0435,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0352,2026-08-30 19:44,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0434,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0353,2026-08-30 20:11,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0433,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0354,2026-08-30 23:27,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0432,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0355,2026-08-31 06:01,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0431,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0356,2026-08-31 08:35,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0430,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0357,2026-08-31 10:49,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0429,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0358,2026-08-31 11:42,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0428,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0359,2026-08-31 12:15,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0427,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0360,2026-08-31 15:29,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0426,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0361,2026-08-31 16:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0425,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0362,2026-08-31 17:04,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0424,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0363,2026-08-31 20:06,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0423,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0364,2026-08-31 20:13,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0422,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0365,2026-08-31 20:40,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0421,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0366,2026-09-01 14:25,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0191,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0367,2026-09-01 15:04,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0420,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0368,2026-09-01 16:20,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0419,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0369,2026-09-01 19:38,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0418,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0370,2026-09-01 21:23,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0417,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0371,2026-09-01 21:49,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0416,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0372,2026-09-02 08:11,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0415,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0373,2026-09-02 08:21,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0414,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0374,2026-09-02 11:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0413,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0375,2026-09-02 12:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0412,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0376,2026-09-02 16:06,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0411,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0377,2026-09-02 16:18,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0410,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0378,2026-09-02 16:36,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0409,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0379,2026-09-02 16:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0408,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0380,2026-09-02 17:33,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0407,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0381,2026-09-02 20:46,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0406,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0382,2026-09-02 20:47,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0405,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0383,2026-09-02 21:14,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0404,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0384,2026-09-02 21:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0403,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0385,2026-09-02 22:43,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0402,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0386,2026-09-03 09:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0401,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0387,2026-09-03 10:25,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0400,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0388,2026-09-03 15:56,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0399,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0389,2026-09-03 17:30,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0398,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0390,2026-09-03 18:00,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0397,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0391,2026-09-03 19:53,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0396,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0392,2026-09-03 23:30,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0395,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0393,2026-09-04 15:44,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0394,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0394,2026-09-04 16:30,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0393,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0395,2026-09-04 18:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0392,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0396,2026-09-04 20:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0391,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0397,2026-09-05 10:09,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0390,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0398,2026-09-05 11:20,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0389,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0399,2026-09-05 11:39,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0388,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0400,2026-09-05 15:02,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0037,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0401,2026-09-05 16:18,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0387,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0402,2026-09-05 16:51,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0386,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0403,2026-09-06 07:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0385,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0404,2026-09-06 12:54,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0384,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0405,2026-09-06 15:14,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0383,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0406,2026-09-06 17:25,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0382,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0407,2026-09-06 18:52,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0381,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0408,2026-09-06 19:55,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0380,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0409,2026-09-07 06:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0379,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0410,2026-09-07 09:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0378,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0411,2026-09-07 10:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0377,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0412,2026-09-07 10:57,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0376,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0413,2026-09-07 12:01,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,México,Mercado Pago,MXN,13.73,5.81,C0375,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0414,2026-09-07 12:37,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0374,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0415,2026-09-07 14:40,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0373,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0416,2026-09-07 14:41,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0372,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0417,2026-09-08 08:03,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0371,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0418,2026-09-08 12:41,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0370,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0419,2026-09-08 17:42,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0369,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0420,2026-09-08 18:07,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0368,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0421,2026-09-09 15:14,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0367,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0422,2026-09-09 17:43,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0366,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0423,2026-09-09 19:00,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0365,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0424,2026-09-10 07:48,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0364,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0425,2026-09-10 08:41,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0363,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0426,2026-09-10 08:53,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0362,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0427,2026-09-11 08:08,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0361,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0428,2026-09-11 13:00,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0360,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0429,2026-09-12 10:28,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0359,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0430,2026-09-12 10:55,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0164,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0431,2026-09-12 10:57,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0358,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0432,2026-09-12 11:09,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0357,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0433,2026-09-12 15:00,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0356,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0434,2026-09-13 07:21,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0355,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0435,2026-09-13 08:48,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0354,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0436,2026-09-13 09:06,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0353,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0437,2026-09-13 10:51,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0352,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0438,2026-09-13 13:29,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0351,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0439,2026-09-13 21:02,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0350,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0440,2026-09-14 16:20,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0349,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0441,2026-09-16 00:02,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0348,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0442,2026-09-16 07:09,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0347,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0443,2026-09-16 08:30,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0346,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0444,2026-09-16 08:38,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0345,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0445,2026-09-16 10:00,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0344,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0446,2026-09-16 16:14,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0343,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0447,2026-09-16 17:16,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0342,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0448,2026-09-17 10:21,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0341,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0449,2026-09-17 19:50,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0340,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0450,2026-09-17 20:40,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0339,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0451,2026-09-18 08:26,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0338,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0452,2026-09-19 09:30,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0337,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0453,2026-09-19 10:25,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0336,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0454,2026-09-19 10:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0335,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0455,2026-09-19 16:36,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0334,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0456,2026-09-19 19:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0333,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0457,2026-09-20 07:05,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0332,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0458,2026-09-20 21:55,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0331,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0459,2026-09-21 11:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0330,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0460,2026-09-21 12:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0329,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0461,2026-09-21 13:11,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0328,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0462,2026-09-21 16:42,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0327,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0463,2026-09-21 23:01,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0326,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0464,2026-09-22 09:41,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0325,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0465,2026-09-22 11:50,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0324,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0466,2026-09-22 18:17,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0323,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0467,2026-09-22 21:37,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0322,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0468,2026-09-23 07:51,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0321,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0469,2026-09-23 11:22,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0320,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0470,2026-09-23 11:27,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0319,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0471,2026-09-23 16:49,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0318,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0472,2026-09-24 11:36,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0317,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0473,2026-09-24 12:09,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0316,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0474,2026-09-25 07:23,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0315,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0475,2026-09-25 11:18,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0314,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0476,2026-09-25 17:10,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0313,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0477,2026-09-26 09:35,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0312,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0478,2026-09-26 09:48,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0311,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0479,2026-09-27 05:37,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0310,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0480,2026-09-27 06:53,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0309,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0481,2026-09-27 07:38,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0308,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0482,2026-09-27 12:41,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0307,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0483,2026-09-27 15:46,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0306,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0484,2026-09-29 08:40,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0305,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0485,2026-09-29 23:15,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0304,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0486,2026-10-01 07:35,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0303,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0487,2026-10-01 20:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0302,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0488,2026-10-01 20:47,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0301,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0489,2026-10-01 20:54,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0300,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0490,2026-10-01 20:55,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0299,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0491,2026-10-01 20:56,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0298,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0492,2026-10-02 06:38,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0297,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0493,2026-11-09 06:42,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0296,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0494,2026-11-09 14:11,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0153,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0495,2026-11-09 14:29,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0295,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0496,2026-11-09 18:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0294,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0497,2026-11-09 20:52,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0293,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0498,2026-11-09 21:51,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0292,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0499,2026-11-10 06:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0291,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0500,2026-11-10 06:40,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0290,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0501,2026-11-10 10:00,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0289,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0502,2026-11-10 12:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0288,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0503,2026-11-10 12:47,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0287,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0504,2026-11-11 09:35,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0286,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0505,2026-11-11 11:13,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0285,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0506,2026-11-11 12:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0284,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0507,2026-11-11 18:05,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0283,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0508,2026-11-12 08:01,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0282,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0509,2026-11-12 11:02,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0281,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0510,2026-11-13 06:34,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0280,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0511,2026-11-13 08:36,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0279,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0512,2026-11-13 08:53,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0278,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0513,2026-11-13 21:27,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0277,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0514,2026-11-13 22:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0276,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0515,2026-11-14 12:43,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0275,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0516,2026-11-14 22:58,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0274,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0517,2026-11-15 07:53,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0273,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0518,2026-11-15 08:19,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0272,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0519,2026-11-15 09:33,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0271,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0520,2026-11-15 10:52,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0270,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0521,2026-11-15 21:02,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0269,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0522,2026-11-16 12:39,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0268,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0523,2026-11-16 19:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0267,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0524,2026-11-16 19:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0266,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0525,2026-11-16 20:00,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0265,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0526,2026-11-17 12:35,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0264,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0527,2026-11-18 08:51,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0263,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0528,2026-11-18 12:42,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0262,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0529,2026-11-18 20:27,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0261,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0530,2026-11-18 20:29,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0260,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0531,2026-11-18 21:18,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0259,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0532,2026-11-19 07:07,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0258,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0533,2026-11-19 07:59,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0257,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0534,2026-11-19 08:04,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0256,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0535,2026-11-19 09:24,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0255,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0536,2026-11-19 09:46,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0254,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0537,2026-11-19 17:16,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0253,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0538,2026-11-20 00:54,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.69,5.8,C0252,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0539,2026-11-20 19:11,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0251,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0540,2026-11-20 20:21,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,PayPal,USD,12.97,5.8,C0250,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0541,2026-11-21 10:18,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0249,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0542,2026-11-21 22:11,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0248,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0543,2026-11-22 09:46,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0247,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0544,2026-11-22 12:13,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0246,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0545,2026-11-22 17:27,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0245,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0546,2026-11-23 06:17,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Completo,Costa Rica,Tarjeta de Crédito,CRC,13.68,5.8,C0244,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0547,2026-11-24 23:46,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.74,C0243,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0548,2026-11-25 13:15,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.74,C0242,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0549,2026-11-25 16:45,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.73,C0241,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0550,2026-11-25 18:18,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.73,C0240,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0551,2026-11-25 19:37,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.73,C0239,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0552,2026-11-26 14:47,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.74,C0238,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0553,2026-11-27 09:03,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.74,C0237,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0554,2026-11-28 09:38,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.74,C0236,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen
+V0555,2026-11-28 15:50,50 Recetas Fáciles Y Saludables En Airfryer,Evergreen,Aprobado,Costa Rica,Tarjeta de Crédito,CRC,13.55,5.74,C0235,50 Recetas AirFryer,Principal,50 Recetas AirFryer × Evergreen

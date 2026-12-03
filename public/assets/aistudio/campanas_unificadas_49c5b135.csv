@@ -1,0 +1,9 @@
+﻿campana,producto_principal,estrategia,objetivo,temperatura,gasto_usd,compras_meta,leads,impresiones,alcance,frecuencia,clics_enlace,visitas_destino,inicio_informe,fin_informe,cpc_enlace_usd,costo_por_compra_meta_usd,ctr_enlace_pct
+Testing A/B · Mujer Metabólica,Mujer Metabólica,Lanzamiento,Compra,Mixta,15.13,2,0,5008,2248,2.23,83,46,2026-04-01,2026-04-30,0.182,7.56,1.66
+Ventas · Mujer Metabólica,Mujer Metabólica,Lanzamiento,Compra,Mixta,80.88,16,0,29381,8095,3.63,537,371,2026-04-01,2026-04-30,0.151,5.06,1.83
+Tráfico frío · Lanzamiento,Mujer Metabólica,Lanzamiento,Captación de leads,Frío,249.19,0,1266,104362,60046,1.74,4166,3034,2026-04-01,2026-04-30,0.06,,3.99
+Tráfico tibio · Lanzamiento,Mujer Metabólica,Lanzamiento,Captación de leads,Tibio,412.42,0,1686,216942,46673,4.65,6274,4716,2026-04-01,2026-04-30,0.066,,2.89
+Cold · AirFryer (09-11-2026),50 Recetas AirFryer,Evergreen,Compra,Frío,194.15,35,0,56882,32646,1.74,1314,1098,2026-05-15,2026-11-28,0.148,5.55,2.31
+Warm · AirFryer (09-11-2026),50 Recetas AirFryer,Evergreen,Compra,Templado,193.67,23,0,76540,31586,2.42,1295,1112,2026-05-15,2026-11-28,0.15,8.42,1.69
+Frío · AirFryer (26-08-2026),50 Recetas AirFryer,Evergreen,Compra,Frío,369.16,76,0,107247,32954,3.25,2080,1729,2026-05-15,2026-11-28,0.177,4.86,1.94
+Templado · AirFryer (26-08-2026),50 Recetas AirFryer,Evergreen,Compra,Templado,370.18,79,0,147253,34599,4.26,2414,1975,2026-05-15,2026-11-28,0.153,4.69,1.64
