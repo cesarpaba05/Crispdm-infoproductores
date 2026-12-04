@@ -99,7 +99,7 @@ export default function App() {
             onClick={() => handleSelectPhase('fase1')}
             className="font-display text-base sm:text-lg font-bold tracking-tight text-white hover:text-indigo-200 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
-            CRISP-DM · Pauta y Ventas
+            CRISP-DM · Infoproductores
           </button>
 
           {/* Zona 2: Pestañas por fase en orden */}
