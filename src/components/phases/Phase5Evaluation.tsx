@@ -62,10 +62,10 @@ export const Phase5Evaluation: React.FC<Phase5EvaluationProps> = ({ dataset }) =
           Fase 5 · Evaluación
         </p>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
-          Respuesta al negocio, aporte por modelo, alerta y límites
+          Respuesta al negocio, aporte por modelo y alerta operativa
         </h1>
         <p className="text-base text-slate-600 max-w-3xl">
-          En esta fase se contrastan los resultados del modelado frente al criterio de éxito del negocio, se detectan focos de pérdida y se documentan los supuestos y límites del análisis.
+          En esta fase se contrastan los resultados del modelado frente al criterio de éxito del negocio y se detectan focos de pérdida antes de definir la estrategia.
         </p>
       </header>
 
@@ -212,39 +212,6 @@ export const Phase5Evaluation: React.FC<Phase5EvaluationProps> = ({ dataset }) =
               </div>
             );
           })}
-        </div>
-      </div>
-
-      {/* Supuestos y límites */}
-      <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4 shadow-xs">
-        <h2 className="text-lg font-semibold text-slate-900">
-          Supuestos y límites del análisis
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-slate-600">
-          <div className="border border-amber-200/80 bg-amber-50/40 rounded-lg p-4 space-y-1.5">
-            <h3 className="font-semibold text-slate-900">
-              1. Fechas tomadas del nombre de campaña
-            </h3>
-            <p className="leading-relaxed">
-              Las exportaciones de Meta consolidan el rango completo del informe (2026-05-15 a 2026-11-28), por lo que las fechas de corte (09-11-2026 y 26-08-2026) se leen directamente del nombre de cada campaña.
-            </p>
-          </div>
-          <div className="border border-amber-200/80 bg-amber-50/40 rounded-lg p-4 space-y-1.5">
-            <h3 className="font-semibold text-slate-900">
-              2. Pauta de leads atribuida al lanzamiento
-            </h3>
-            <p className="leading-relaxed">
-              La totalidad del gasto en captación de leads (661,61 USD en tráfico frío y tibio) se asigna a Mujer Metabólica × Lanzamiento dentro del denominador global (757,62 USD), ya que alimenta ese ciclo de venta.
-            </p>
-          </div>
-          <div className="border border-amber-200/80 bg-amber-50/40 rounded-lg p-4 space-y-1.5">
-            <h3 className="font-semibold text-slate-900">
-              3. Modelado exploratorio con n = 6
-            </h3>
-            <p className="leading-relaxed">
-              Las regresiones OLS y el árbol de profundidad 1 se estiman sobre 6 campañas de compra. Los resultados son exploratorios y direccionales, no pruebas de inferencia causal confirmatoria.
-            </p>
-          </div>
         </div>
       </div>
     </section>
